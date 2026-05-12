@@ -1,0 +1,10 @@
+# Configuración del OneBlock Skyblock
+oneblock:
+  world-name: "oneblock_world"
+  max-lives: 25
+  spawn-height: 100
+
+messages:
+  welcome: "§a¡Bienvenido al OneBlock Skyblock, {player}!"
+  no-lives: "§c¡Te quedaste sin vidas! Reiniciando partida..."
+  lives-remaining: "§eVidas restantes: {lives}"

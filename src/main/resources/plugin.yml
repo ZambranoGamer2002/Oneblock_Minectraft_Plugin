@@ -1,0 +1,12 @@
+name: OneBlockSkyblock
+version: 1.0.0
+main: com.zambranogg.oneblock.OneBlockPlugin
+api-version: 1.21
+load: STARTUP
+description: Plugin de OneBlock Skyblock
+author: ZambranoGGPlays
+
+commands:
+  oneblock:
+    description: Comando principal del OneBlock
+    usage: /oneblock
